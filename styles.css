@@ -1045,6 +1045,7 @@ textarea {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--text-muted);
+  text-align: right;
 }
 
 .project-title {
@@ -1056,6 +1057,7 @@ textarea {
 
 .project-bullets {
   flex: 1;
+  align-content: start;
 }
 
 .tech-list {
@@ -1445,7 +1447,8 @@ a.contact-value:hover {
 }
 
 @media (min-width: 1024px) {
-  .skills-grid {
+  .skills-grid,
+  .projects-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
